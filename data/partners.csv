@@ -1,0 +1,101 @@
+partner_id,partner_name,region,partner_type,onboarding_date,status
+101,Nexora Technologies,AMER,Reseller,2022-02-21,Active
+102,Nexora Solutions,APAC,Reseller,2022-10-13,Active
+103,Nexora Systems,AMER,Service Provider,2022-06-28,Active
+104,Nexora Digital,APAC,Reseller,2022-07-11,Active
+105,Nexora Networks,AMER,Service Provider,2022-02-24,Active
+106,Nexora Global,AMER,Service Provider,2024-05-09,Active
+107,Nexora Consulting,AMER,Distributor,2022-01-14,Active
+108,Nexora Enterprises,APAC,Service Provider,2024-05-15,Active
+109,Nexora Services,APAC,Reseller,2023-11-21,Active
+110,Nexora Innovations,EMEA,Reseller,2024-01-06,Active
+111,CloudBridge Technologies,AMER,Distributor,2022-03-30,Active
+112,CloudBridge Solutions,AMER,Reseller,2024-02-15,Active
+113,CloudBridge Systems,EMEA,Service Provider,2024-01-11,Active
+114,CloudBridge Digital,AMER,Reseller,2022-04-04,Active
+115,CloudBridge Networks,EMEA,Reseller,2023-04-22,Active
+116,CloudBridge Global,EMEA,Distributor,2024-07-17,Active
+117,CloudBridge Consulting,EMEA,Reseller,2024-01-29,Active
+118,CloudBridge Enterprises,AMER,Distributor,2022-05-27,Active
+119,CloudBridge Services,APAC,Service Provider,2023-05-17,Active
+120,CloudBridge Innovations,EMEA,Distributor,2023-03-26,Active
+121,Vertex Technologies,APAC,Reseller,2022-03-07,Active
+122,Vertex Solutions,EMEA,Distributor,2022-05-16,Active
+123,Vertex Systems,AMER,Service Provider,2023-10-07,Active
+124,Vertex Digital,EMEA,Distributor,2024-07-28,Active
+125,Vertex Networks,APAC,Reseller,2023-06-23,Active
+126,Vertex Global,EMEA,Service Provider,2024-03-28,Active
+127,Vertex Consulting,APAC,Service Provider,2024-10-07,Active
+128,Vertex Enterprises,APAC,Reseller,2022-11-10,Active
+129,Vertex Services,AMER,Distributor,2022-05-11,Active
+130,Vertex Innovations,AMER,Distributor,2024-12-19,Active
+131,Quantum Technologies,AMER,Reseller,2022-08-23,Active
+132,Quantum Solutions,AMER,Distributor,2023-11-28,Active
+133,Quantum Systems,EMEA,Reseller,2024-07-18,Active
+134,Quantum Digital,AMER,Service Provider,2023-06-24,Inactive
+135,Quantum Networks,APAC,Service Provider,2022-08-06,Active
+136,Quantum Global,EMEA,Service Provider,2024-11-05,Active
+137,Quantum Consulting,APAC,Distributor,2022-11-27,Active
+138,Quantum Enterprises,AMER,Reseller,2023-10-26,Active
+139,Quantum Services,APAC,Distributor,2023-09-22,Active
+140,Quantum Innovations,APAC,Service Provider,2022-06-11,Active
+141,BluePeak Technologies,EMEA,Reseller,2024-12-26,Active
+142,BluePeak Solutions,APAC,Service Provider,2024-08-31,Inactive
+143,BluePeak Systems,APAC,Distributor,2024-12-16,Active
+144,BluePeak Digital,EMEA,Reseller,2023-02-16,Active
+145,BluePeak Networks,EMEA,Service Provider,2024-02-04,Active
+146,BluePeak Global,AMER,Distributor,2022-09-05,Active
+147,BluePeak Consulting,APAC,Distributor,2022-02-13,Active
+148,BluePeak Enterprises,APAC,Service Provider,2023-03-28,Active
+149,BluePeak Services,AMER,Service Provider,2022-05-01,Active
+150,BluePeak Innovations,APAC,Distributor,2022-05-26,Active
+151,Nova Technologies,EMEA,Service Provider,2024-09-21,Active
+152,Nova Solutions,APAC,Service Provider,2024-08-26,Active
+153,Nova Systems,EMEA,Distributor,2023-01-25,Active
+154,Nova Digital,AMER,Distributor,2023-12-27,Active
+155,Nova Networks,EMEA,Service Provider,2022-04-21,Active
+156,Nova Global,AMER,Reseller,2022-05-05,Active
+157,Nova Consulting,EMEA,Reseller,2023-05-25,Active
+158,Nova Enterprises,AMER,Distributor,2022-10-15,Active
+159,Nova Services,EMEA,Distributor,2023-05-27,Active
+160,Nova Innovations,APAC,Distributor,2022-07-20,Active
+161,Apex Technologies,AMER,Reseller,2022-07-11,Inactive
+162,Apex Solutions,APAC,Reseller,2024-04-12,Active
+163,Apex Systems,APAC,Distributor,2022-05-01,Active
+164,Apex Digital,APAC,Distributor,2023-06-28,Inactive
+165,Apex Networks,EMEA,Distributor,2024-05-16,Active
+166,Apex Global,AMER,Service Provider,2024-09-23,Active
+167,Apex Consulting,EMEA,Reseller,2022-04-30,Active
+168,Apex Enterprises,AMER,Reseller,2023-10-05,Active
+169,Apex Services,AMER,Distributor,2024-10-26,Inactive
+170,Apex Innovations,AMER,Reseller,2022-04-27,Inactive
+171,Orbit Technologies,APAC,Reseller,2022-05-21,Active
+172,Orbit Solutions,AMER,Reseller,2024-04-06,Active
+173,Orbit Systems,AMER,Reseller,2022-03-23,Active
+174,Orbit Digital,EMEA,Service Provider,2024-12-06,Active
+175,Orbit Networks,EMEA,Reseller,2023-10-06,Active
+176,Orbit Global,EMEA,Reseller,2023-09-07,Active
+177,Orbit Consulting,APAC,Reseller,2024-07-27,Active
+178,Orbit Enterprises,AMER,Reseller,2022-05-31,Active
+179,Orbit Services,AMER,Distributor,2022-09-29,Inactive
+180,Orbit Innovations,APAC,Reseller,2024-01-27,Active
+181,Zenith Technologies,EMEA,Service Provider,2023-09-12,Active
+182,Zenith Solutions,AMER,Service Provider,2022-01-17,Active
+183,Zenith Systems,AMER,Distributor,2022-08-01,Inactive
+184,Zenith Digital,APAC,Distributor,2022-08-25,Active
+185,Zenith Networks,AMER,Service Provider,2022-11-15,Active
+186,Zenith Global,AMER,Reseller,2023-12-04,Active
+187,Zenith Consulting,AMER,Distributor,2024-11-01,Active
+188,Zenith Enterprises,APAC,Reseller,2024-05-17,Active
+189,Zenith Services,APAC,Reseller,2023-11-15,Active
+190,Zenith Innovations,AMER,Distributor,2022-11-27,Active
+191,CoreLink Technologies,AMER,Service Provider,2024-05-25,Active
+192,CoreLink Solutions,APAC,Reseller,2022-11-02,Active
+193,CoreLink Systems,EMEA,Service Provider,2022-10-31,Active
+194,CoreLink Digital,APAC,Distributor,2024-01-17,Active
+195,CoreLink Networks,APAC,Distributor,2023-03-07,Active
+196,CoreLink Global,AMER,Reseller,2023-12-26,Active
+197,CoreLink Consulting,EMEA,Service Provider,2022-11-13,Inactive
+198,CoreLink Enterprises,APAC,Reseller,2022-12-29,Active
+199,CoreLink Services,APAC,Reseller,2023-11-12,Active
+200,CoreLink Innovations,EMEA,Service Provider,2023-05-24,Active
